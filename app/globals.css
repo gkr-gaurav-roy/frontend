@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Default Light Mode Colors */
+:root {
+  --foreground-rgb: 28, 28, 30;           /* Darker gray text */
+  --background-start-rgb: 250, 252, 255;  /* Very light blue start */
+  --background-end-rgb: 255, 255, 255;    /* White end */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 245, 245, 245;      /* Light text */
+    --background-start-rgb: 15, 18, 28;   /* Dark navy start */
+    --background-end-rgb: 20, 22, 38;     /* Dark navy end */
+  }
+}
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;       /* Soft off-white */
+    --foreground: 210 10% 15%;       /* Dark slate */
+    --card: 210 40% 100%;            /* White card */
+    --card-foreground: 210 10% 15%;
+    --popover: 210 45% 100%;
+    --popover-foreground: 210 10% 15%;
+    --primary: 220 90% 55%;          /* Vibrant blue */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 40 80% 95%;         /* Soft yellow */
+    --secondary-foreground: 210 10% 15%;
+    --muted: 40 80% 95%;
+    --muted-foreground: 210 10% 40%;
+    --accent: 200 90% 65%;           /* Light cyan accent */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 75% 60%;        /* Soft red */
+    --destructive-foreground: 0 0% 100%;
+    --border: 210 15% 90%;
+    --input: 210 15% 90%;
+    --ring: 220 90% 55%;
+    --chart-1: 220 90% 55%;
+    --chart-2: 190 85% 55%;
+    --chart-3: 160 75% 55%;
+    --chart-4: 40 90% 60%;
+    --chart-5: 340 80% 55%;
+    --radius: 0.75rem;               /* Slightly rounded corners */
+  }
+
+  /* Dark Mode */
+  .dark {
+    --background: 220 15% 12%;       /* Dark navy */
+    --foreground: 210 10% 95%;       /* Light slate */
+    --card: 220 15% 15%;
+    --card-foreground: 210 10% 95%;
+    --popover: 220 15% 15%;
+    --popover-foreground: 210 10% 95%;
+    --primary: 220 85% 65%;          /* Blue accent */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 40 75% 20%;         /* Dark yellow accent */
+    --secondary-foreground: 210 10% 95%;
+    --muted: 210 15% 20%;
+    --muted-foreground: 210 10% 65%;
+    --accent: 200 85% 65%;           /* Cyan accent */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 70% 50%;        /* Red for danger */
+    --destructive-foreground: 0 0% 100%;
+    --border: 210 15% 20%;
+    --input: 210 15% 20%;
+    --ring: 220 85% 55%;
+    --chart-1: 220 85% 65%;
+    --chart-2: 190 85% 55%;
+    --chart-3: 160 75% 55%;
+    --chart-4: 40 90% 60%;
+    --chart-5: 340 80% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
